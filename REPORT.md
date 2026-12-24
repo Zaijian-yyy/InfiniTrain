@@ -1,5 +1,7 @@
 # T2-2-1 中期技术报告 · InfiniTrain 张量布局与梯度
 
+**嘻嘻不嘻嘻** · 崔灿（队长）、尹凌、许晨鑫
+
 评测基线为 InfiniTensor/InfiniTrain 的 9df8a0c，参赛分支为 Zaijian-yyy/InfiniTrain 的 2026-fall-Zaijian-yyy-T2-2-1，测试提交为 e49814e。
 
 ## 设计决策
