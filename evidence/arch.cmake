@@ -1,0 +1,1 @@
+cmake_language(DEFER CALL set_target_properties infini_train_cuda_kernels PROPERTIES CUDA_ARCHITECTURES "120")
